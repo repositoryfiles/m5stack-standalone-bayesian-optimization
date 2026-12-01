@@ -11,6 +11,7 @@
 | test_bo_advanced.py | 多峰性関数、ノイズ付き関数とランダム探索の比較 |
 | test_bo_recheck.py | ノイズ付き関数の候補再評価 |
 | core2_pd_bayes_standalone.py | 二輪倒立振子の実機探索 |
+| core2_pd_bayes_standalone_v2.py | 二輪倒立振子の実機探索（最終結果表示機能の追加版） |
 | data/ | 予備実験と実機3セットの元CSV |
 
 ## 環境

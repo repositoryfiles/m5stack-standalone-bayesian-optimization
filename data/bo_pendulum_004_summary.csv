@@ -1,0 +1,3 @@
+candidate,kp,kd,mean_cost,mean_rms,successes,trials,selected
+check_measured,56.0,1.4,0.455723936,0.455723936,5,5,1
+check_predicted,52.0,1.2,0.48962836,0.48962836,5,5,0
